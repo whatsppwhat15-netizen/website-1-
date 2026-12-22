@@ -1,0 +1,9 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+  # The site lives in this subfolder. build.js reads and writes relative to it.
+  base = "website for academy"
+  # Plain Node.js page generator with no dependencies to install.
+  command = "node build.js"
+  # Relative to base: the HTML is generated next to styles.css, script.js and assets/.
+  publish = "."
